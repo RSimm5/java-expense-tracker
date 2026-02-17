@@ -1,0 +1,12 @@
+### Add expense
+POST http://localhost:8080/expenses
+Content-Type: application/json
+
+{
+  "category": "Food",
+  "amount": 12.5,
+  "date": "2026-02-17"
+}
+
+### Get total
+GET http://localhost:8080/expenses/total
